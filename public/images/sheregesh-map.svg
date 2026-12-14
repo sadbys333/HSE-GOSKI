@@ -1,0 +1,5 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="400" fill="#f8fafc"/>
+  <path d="M30,340 L120,160 L240,300 L340,120 L460,260 L580,340 Z" fill="#e2e8f0" stroke="#64748b"/>
+  <text x="300" y="380" font-family="Arial" font-size="14" fill="#475569" text-anchor="middle">Схема трасс — Шерегеш</text>
+</svg>

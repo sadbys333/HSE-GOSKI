@@ -1,0 +1,17 @@
+<svg width="800" height="480" viewBox="0 0 800 480" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="mtn3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#sky3)"/>
+  <path d="M0,430 L80,260 L220,410 L360,200 L500,380 L640,220 L780,400 L800,430 Z" fill="url(#mtn3)" stroke="#64748b" stroke-width="2"/>
+  <circle cx="700" cy="110" r="36" fill="#fbbf24"/>
+  <path d="M100,430 L160,300 L240,430 Z" fill="#f1f5f9"/>
+  <path d="M420,430 L480,280 L560,430 Z" fill="#f1f5f9"/>
+</svg>
