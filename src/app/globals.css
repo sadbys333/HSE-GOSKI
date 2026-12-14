@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 248 250 252;
+    --foreground: 15 23 42;
+
+    --card: 255 255 255;
+    --card-foreground: 15 23 42;
+
+    --popover: 255 255 255;
+    --popover-foreground: 15 23 42;
+
+    --primary: 14 165 233;
+    --primary-foreground: 255 255 255;
+
+    --secondary: 241 245 249;
+    --secondary-foreground: 15 23 42;
+
+    --muted: 234 236 240;
+    --muted-foreground: 107 114 128;
+
+    --accent: 14 165 233;
+    --accent-foreground: 255 255 255;
+
+    --destructive: 239 68 68;
+    --destructive-foreground: 255 255 255;
+
+    --border: 226 232 240;
+    --input: 226 232 240;
+    --ring: 14 165 233;
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 15 23 42;
+    --foreground: 245 245 245;
+
+    --card: 31 41 55;
+    --card-foreground: 245 245 245;
+
+    --popover: 31 41 55;
+    --popover-foreground: 245 245 245;
+
+    --primary: 14 165 233;
+    --primary-foreground: 255 255 255;
+
+    --secondary: 55 65 81;
+    --secondary-foreground: 245 245 245;
+
+    --muted: 75 85 99;
+    --muted-foreground: 156 163 175;
+
+    --accent: 14 165 233;
+    --accent-foreground: 255 255 255;
+
+    --destructive: 239 68 68;
+    --destructive-foreground: 255 255 255;
+
+    --border: 75 85 99;
+    --input: 75 85 99;
+    --ring: 14 165 233;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer components {
+  .card-resort {
+    @apply bg-card border border-border rounded-xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-300;
+  }
+  .btn-primary {
+    @apply bg-primary text-primary-foreground px-4 py-2 rounded-lg text-sm font-medium hover:bg-blue-600 transition-colors;
+  }
+  .btn-secondary {
+    @apply bg-secondary text-secondary-foreground px-4 py-2 rounded-lg text-sm font-medium hover:bg-gray-200 transition-colors;
+  }
+  .resort-section {
+    @apply bg-card border border-border rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow duration-300;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold border border-current;
+  }
+  .glass-panel {
+    @apply bg-white/80 backdrop-blur-md border border-white/40 shadow-sm;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
